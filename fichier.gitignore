@@ -1,0 +1,20 @@
+# Fichiers objets et exécutables
+*.o
+*.a
+*.so
+
+# Exécutables spécifiques (à adapter si besoin)
+mandelbrot/mandelbrot
+labyrinthe/gen_lab
+labyrinthe/gen_lab-parallel
+labyrinthe/chemin_lab
+
+# Fichiers temporaires et résultats
+*.csv
+*.png
+*.ppm
+*.tar.gz
+labyrinthe/laby.lab
+
+# Fichiers système
+.DS_Store
